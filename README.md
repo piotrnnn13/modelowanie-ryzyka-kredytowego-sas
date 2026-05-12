@@ -1,0 +1,1 @@
+# modelowanie-ryzyka-kredytowego-sas
